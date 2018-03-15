@@ -7,6 +7,7 @@ Init root
 }
 ```
 
+Add vars in root
 ```css
 :root{
   --body: #ffffff;

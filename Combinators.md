@@ -1,0 +1,4 @@
+- Descendant
+- Adjacent Sibling
+- Child
+- General Sibling

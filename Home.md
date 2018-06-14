@@ -27,3 +27,21 @@ https://www.educative.io/collection/5191711974227968/5641332169113600
 
 }
 ```
+
+## Nested
+```scss
+.header{
+  &.is-fixed{
+    position: fixed;
+  }
+}
+```
+
+```scss
+.header{
+  color: red;
+  .navigation{
+    position: relative;
+  }
+}
+```

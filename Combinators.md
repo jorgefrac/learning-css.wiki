@@ -1,6 +1,9 @@
 ### Descendant
 ```scss
 .header{
+  width: 100%;
+  position: relative;
+
   .logo{
     color: red;
   }

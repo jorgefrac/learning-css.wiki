@@ -1,5 +1,15 @@
 https://www.educative.io/collection/5191711974227968/5641332169113600
 
+## Comments
+
+```css
+/*My comment*/
+
+/*
+- More comments...
+*/
+```
+
 ## ID
 ```css
 /*Good*/
@@ -9,6 +19,11 @@ https://www.educative.io/collection/5191711974227968/5641332169113600
 
 /*Bad*/
 #1header{
+
+}
+
+/*Correct*/
+#header1{
 
 }
 ```

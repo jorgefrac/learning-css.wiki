@@ -1,4 +1,4 @@
-- Descendant
+### Descendant
 ```scss
 .header{
   .logo{
@@ -7,7 +7,7 @@
 }
 ```
 
-- Child
+### Child
 ```scss
 .header{
   > p{
@@ -16,12 +16,12 @@
 }
 ```
 
-- Adjacent Sibling
+### Adjacent Sibiling
 ```scss
 
 ```
 
-- General Sibling
+### General Sibling
 ```scss
 
 ```

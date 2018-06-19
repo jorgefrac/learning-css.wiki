@@ -1,4 +1,5 @@
 https://www.educative.io/collection/5191711974227968/5641332169113600
+https://developer.mozilla.org/es/docs/Web/CSS/Selectores_atributo
 
 ## Comments
 
